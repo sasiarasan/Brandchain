@@ -1,0 +1,7 @@
+{
+  "name": "Brandchain",
+  "description": "A blockchain-based product anti-counterfeiting system allowing brands to mint digital twins and consumers to verify authenticity with AI-enhanced insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
